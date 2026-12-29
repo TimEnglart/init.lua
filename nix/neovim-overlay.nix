@@ -171,7 +171,7 @@ let
     llvmPackages_latest.clang
     llvmPackages_latest.clang-tools
     # Cmake
-    cmake-language-server
+    pkgsMaster.cmake-language-server
     # C#
     # csharp-ls
     pkgsStable.roslyn-ls
